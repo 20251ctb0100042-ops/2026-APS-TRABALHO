@@ -63,6 +63,9 @@ A pasta `exemplo-bibliotech/` tem as seções do BiblioTech já resolvidas, com 
 
 O exemplo cresce a cada aula no repositório do modelo. A cópia que veio para o seu repositório para na seção que existia no dia em que você o criou. Para ver as seções novas, é lá que você olha.
 
+## Declaração de uso de Inteligência Artificial
+
+Usei a inteligencia artificial como auxilio em algumas partes dos documentos e de meu diagramas
 ---
 
 **Orientador:** Profe. Berssa \| Dr. João Henrique Berssanette
