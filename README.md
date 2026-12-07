@@ -45,7 +45,7 @@ A numeração é a do modelo de trabalho do IFPR, a mesma dos trabalhos de Proje
 
 ## 🖥️ Demonstração
 
-🔒 *Preenchida na Aula 29, junto com a seção 4.2.7. Aqui entra a imagem da tela principal do protótipo.*
+![Tela principal](prototipos/tela-1.png)
 
 ---
 
