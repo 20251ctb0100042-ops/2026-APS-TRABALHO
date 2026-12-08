@@ -65,7 +65,7 @@ O exemplo cresce a cada aula no repositório do modelo. A cópia que veio para o
 
 ## Declaração de uso de Inteligência Artificial
 
-Usei a inteligencia artificial como auxilio em algumas partes dos documentos e de meu diagramas
+Usei a inteligencia artificial como auxilio na organizacao e estrutura de algumas sessoes de meus documentos e também em alguams partes de meus diagramas
 ---
 
 **Orientador:** Profe. Berssa \| Dr. João Henrique Berssanette
